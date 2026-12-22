@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quillatoo · Calm word games</title>
+<meta name="description" content="Quillatoo makes small, calm word games. Privacy policy and support for Word Cube Classic.">
+<style>
+  :root {
+    --bg-top: #fff5ee; --bg-bottom: #fadfd1; --ink: #4d384d; --soft: #8f7585;
+    --tile: #ffdb80; --tile-ink: #29292f; --card: #fffdf9; --accent: #f28f7a; --line: #ead6cc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; color: var(--ink); line-height: 1.6;
+    font-family: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(var(--bg-top), var(--bg-bottom)) fixed;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  nav { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+  nav a { color: var(--soft); text-decoration: none; font-weight: 600; font-size: 15px; }
+  nav a:hover { color: var(--ink); }
+  .tiles { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 12px 0 18px; }
+  .tile {
+    width: 52px; height: 56px; border-radius: 10px; background: var(--tile); color: var(--tile-ink);
+    display: grid; place-items: center; font-weight: 800; font-size: 28px;
+    box-shadow: 0 4px 0 #e0b65c; transform: rotate(var(--r, 0deg));
+  }
+  .hero { text-align: center; margin-bottom: 48px; }
+  .hero p { font-size: 19px; color: var(--soft); margin: 0; }
+  section {
+    background: var(--card); border-radius: 22px; padding: 28px 30px; margin-bottom: 22px;
+    box-shadow: 0 2px 0 var(--line);
+  }
+  h2 { margin: 0 0 6px; font-size: 26px; }
+  h3 { margin: 22px 0 4px; font-size: 18px; }
+  .note { color: var(--soft); font-size: 14px; margin-top: 0; }
+  .game { border-left: 6px solid var(--accent); padding-left: 16px; margin-top: 18px; }
+  .game strong { font-size: 20px; }
+  ul { padding-left: 22px; }
+  a { color: #c4604c; }
+  footer { text-align: center; color: var(--soft); font-size: 14px; margin-top: 36px; }
+  @media (max-width: 520px) { .tile { width: 40px; height: 44px; font-size: 22px; } section { padding: 22px 20px; } }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#privacy">Privacy policy</a>
+    <a href="#support">Support</a>
+  </nav>
+
+  <header class="hero">
+    <div class="tiles" aria-label="Quillatoo">
+      <span class="tile" style="--r:-4deg">Q</span><span class="tile" style="--r:2deg">U</span>
+      <span class="tile" style="--r:-2deg">I</span><span class="tile" style="--r:3deg">L</span>
+      <span class="tile" style="--r:-3deg">L</span><span class="tile" style="--r:2deg">A</span>
+      <span class="tile" style="--r:-2deg">T</span><span class="tile" style="--r:4deg">O</span>
+      <span class="tile" style="--r:-3deg">O</span>
+    </div>
+    <p>Small, calm word games.</p>
+  </header>
+
+  <section id="games">
+    <h2>Games</h2>
+    <div class="game">
+      <strong>Word Cube Classic</strong><br>
+      A word puzzle on a cube. Spell words from each face's letter wheel, turn the cube, and watch
+      letters carry over the edges to the next face. Play at your own pace, race the clock in Timed
+      mode, or try the Daily cube. Coming soon to Google Play.
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="note">Applies to all Quillatoo games, including Word Cube Classic. Last updated 22 December 2026.</p>
+
+    <p>Our games are made to be played quietly and privately. In short: <strong>we don't collect any
+    personal information</strong>, there are no accounts, no ads and no tracking.</p>
+
+    <h3>What we collect</h3>
+    <p>Nothing. Our games don't ask for your name, email, location, contacts or photos, and they don't
+    send any information about you or your device to us or to anyone else.</p>
+
+    <h3>What stays on your phone</h3>
+    <p>Your game progress, scores and settings are saved only on your own device. We can't see them.
+    Uninstalling the game, or using "Reset progress" in its settings, deletes them.</p>
+
+    <h3>Permissions</h3>
+    <p>Word Cube Classic only asks for permission to <strong>vibrate</strong>, for the gentle taps you feel
+    while playing. You can turn vibration off in the game's settings.</p>
+
+    <h3>Purchases</h3>
+    <p>If a game offers an optional one-time purchase to unlock more puzzles, payment is handled entirely
+    by Google Play. We never see your card or payment details. Google's own privacy policy applies to that
+    purchase.</p>
+
+    <h3>Ads, analytics and third parties</h3>
+    <p>Our games have no advertising, no analytics and no third-party tracking tools, and we don't share or
+    sell any data, because we don't have any.</p>
+
+    <h3>Children</h3>
+    <p>Our games are suitable for all ages. Because we collect no personal information, we don't knowingly
+    collect information from children.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy ever changes, for example if a game adds a new feature, we'll update this page and the
+    date above.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about privacy? Email <a href="mailto:quillatoo@gmail.com">quillatoo@gmail.com</a>.</p>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Found a bug, stuck on a puzzle, or have an idea? We'd love to hear from you.</p>
+    <p>Email <a href="mailto:quillatoo@gmail.com">quillatoo@gmail.com</a>. It helps to mention the game,
+    your phone model and what happened.</p>
+  </section>
+
+  <footer>© 2026 Quillatoo</footer>
+</main>
+</body>
+</html>
